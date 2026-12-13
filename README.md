@@ -1,4 +1,4 @@
-# Plataforma Web de Gestion de Eventos Academicos y Participantes - Producto Académico 04
+# Plataforma Web de Gestion de Eventos Academicos y Participantes - Producto Académico 04 - Curso de Desarrollo de Aplicaciones Web
 
 Se realizó una aplicacion frontend desarrollada en React con Vite, React Router, Axios y Bootstrap, con pruebas automatizadas en Jest y React Testing Library.
 
